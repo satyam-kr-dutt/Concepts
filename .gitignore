@@ -39,9 +39,17 @@ app.*.symbols
 # Obfuscation related
 app.*.map.json
 
-# Android Studio will place build artifacts here
+# Android Studio build artifacts
 /android/app/debug
 /android/app/profile
 /android/app/release
 
+# Sentry
 sentry.properties
+
+# Firebase / Google Cloud secrets
+functions/service-account.json
+*.json
+.env
+.env.*
+firebase-adminsdk*.json
